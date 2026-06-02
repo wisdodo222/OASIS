@@ -1,0 +1,6 @@
+{
+  "name": "Oasis - Professional Age Calculator",
+  "description": "A premium, client-side, highly robust and professional age calculator displaying chronological age breakdown and total days lived.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

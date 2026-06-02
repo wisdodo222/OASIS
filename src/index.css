@@ -1,0 +1,45 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Outfit", sans-serif;
+  --font-sans: "Plus Jakarta Sans", sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+  
+  --color-oasis-turquoise: #028090;
+  --color-oasis-turquoise-dark: #004e5a;
+  --color-oasis-indigo: #4a57fc;
+  --color-oasis-indigo-dark: #313ba8;
+  --color-oasis-pink: #f72585;
+  --color-oasis-pink-dark: #b5179e;
+  --color-oasis-amber: #ffb703;
+  --color-oasis-amber-dark: #fb8500;
+}
+
+/* Base Scrollbars & Focus outlines */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #f1f5f9;
+}
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(to bottom, #028090, #4a57fc);
+  border-radius: 4px;
+}
+
+/* Pulsing and smooth animations */
+@keyframes pulseGlow {
+  0%, 100% {
+    opacity: 0.6;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.85;
+    transform: scale(1.03);
+  }
+}
+
+.animate-pulse-glow {
+  animation: pulseGlow 10s infinite ease-in-out;
+}
